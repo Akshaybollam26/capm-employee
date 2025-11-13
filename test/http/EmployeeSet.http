@@ -1,0 +1,76 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### EmployeeSet
+# @name EmployeeSet_GET
+GET {{server}}/odata/v4/employee-set/EmployeeSet
+Authorization: Basic {{username}}:{{password}}
+
+
+### EmployeeSet
+# @name EmployeeSet_POST
+POST {{server}}/odata/v4/employee-set/EmployeeSet
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "20726253-d7cd-4eb9-8a86-a99346a7e6a7",
+  "nameFirst": "SameFirst-20726253",
+  "nameLast": "nameLast-20726253",
+  "nameMiddle": "nameMiddle-20726253",
+  "nameInitials": "nameInitials-20726253",
+  "gender": "3",
+  "language": "3",
+  "phoneNumber": "phoneNumber-20726253",
+  "email": "email-20726253",
+  "loginName": "ame-20726253",
+  "Currency": {
+    "code": "USD"
+  },
+  "salaryAmount": 13930.37,
+  "accountNumber": "tNumber-20726253",
+  "bankId": "20726253",
+  "bankName": "bankName-20726253"
+}
+
+
+### EmployeeSet
+# @name EmployeeSet_PATCH
+PATCH {{server}}/odata/v4/employee-set/EmployeeSet/20726253-d7cd-4eb9-8a86-a99346a7e6a7
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "20726253-d7cd-4eb9-8a86-a99346a7e6a7",
+  "nameFirst": "nameFirst-20726253",
+  "nameLast": "nameLast-20726253",
+  "nameMiddle": "nameMiddle-20726253",
+  "nameInitials": "nameInitials-20726253",
+  "gender": "3",
+  "language": "3",
+  "phoneNumber": "phoneNumber-20726253",
+  "email": "email-20726253",
+  "loginName": "ame-20726253",
+  "Currency": {
+    "code": "409"
+  },
+  "salaryAmount": 1393260.37,
+  "accountNumber": "tNumber-20726253",
+  "bankId": "20726253",
+  "bankName": "bankName-20726253"
+}
+
+
+### EmployeeSet
+# @name EmployeeSet_DELETE
+DELETE {{server}}/odata/v4/employee-set/EmployeeSet/20726253-d7cd-4eb9-8a86-a99346a7e6a7
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Currencies
+# @name Currencies_GET
+GET {{server}}/odata/v4/employee-set/Currencies
+Authorization: Basic {{username}}:{{password}}
